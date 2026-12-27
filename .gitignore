@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+build/
+dist/
+*.egg-info/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# CAD / FEA / Office heavy binaries and solver outputs
+*.prt
+*.fem
+*.sim
+*.op2
+*.f04
+*.f06
+*.dat
+*.diag
+*.log
+*.pptx
+*.docx
+*.pdf
